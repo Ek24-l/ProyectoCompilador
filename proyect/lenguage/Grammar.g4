@@ -1,7 +1,7 @@
 grammar Grammar;
 
 /*Definicion Programa*/
-program:(statementNEWLINE)*EOF;
+program:(statement NEWLINE)*EOF;
 
 
 statement: assing|print|if_statement|for_statement;
@@ -19,7 +19,7 @@ if_statement:'if''('expr')'block;
 for_statement:'for''('assing';'expr':'assing')'block;
 
 /*Definimos un block*/
-block:'{'(statenment NEWLINE)*'}';
+block:'{'(statement NEWLINE)*'}';
 
 /*Definimos expr*/
 expr:expr op=('*'|'/')expr
